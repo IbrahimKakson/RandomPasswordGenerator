@@ -1,0 +1,16 @@
+# Keeps my repo clean - mostly just OS junk and IDE folders
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# VS Code & other editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AI/Temp stuff I don't need to push
+.gemini/
+brain/
+/tmp/
